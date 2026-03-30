@@ -1,0 +1,16 @@
+[package]
+name = "constmap"
+version = "0.1.0"
+edition = "2021"
+description = "A fast immutable string-to-u64 map using binary fuse filter construction"
+license = "Apache-2.0"
+
+[dependencies]
+xxhash-rust = { version = "0.8", features = ["xxh64"] }
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "lookup"
+harness = false
